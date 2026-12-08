@@ -35,6 +35,10 @@ const { title = 'Stefan Vermaas', description = 'Ruby Engineer' } = Astro.props;
     <meta name="twitter:creator" content="@stefanvermaas" />
     
     <link rel="alternate" type="application/rss+xml" title="Stefan Vermaas" href="/rss.xml" />
+
+    {import.meta.env.PROD && (
+      <script is:inline src="https://cdn.usefathom.com/script.js" data-site="OBVITICE" defer></script>
+    )}
   </head>
   <body>
     <div class="container" role="document">
